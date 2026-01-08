@@ -60,7 +60,7 @@ The server automatically provides expert context - no `@mcp` calls needed!
 ## MCP Server Hosting
 
 - **Production URL**: https://mcp.openfga.dev
-- **MCP Endpoint**: https://omcp.openfga.dev/mcp
+- **MCP Endpoint**: https://mcp.openfga.dev/mcp
 - **Health Check**: https://mcp.openfga.dev/health
 - **Protocol**: MCP Streamable HTTP (2025-03-26)
 
@@ -94,7 +94,7 @@ The server automatically triggers expert context for queries containing:
 - `openfga dsl`, `openfga schema`, `openfga relations`
 - `openfga types`, `authorization tuple`
 
-## �️ **Available Tools**
+## 🛠️ **Available Tools**
 
 ### 1. `get_context_for_query`
 Analyzes queries and returns relevant OpenFGA context.
